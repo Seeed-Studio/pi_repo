@@ -1,3 +1,7 @@
+# NOTE: This file documents the published suites. Actual aptly state lives in db/.
+# Suites marked FROZEN are kept byte-identical for legacy users — do not republish them.
+
+# --- FROZEN (2019, signed with old key 4A3BF8AC / primary BB8F40F3) ---
 Codename: stretch
 Suite: stable
 Components: main
@@ -22,3 +26,19 @@ Architectures: arm64 source
 Description: repository for ubuntu bionic
 SignWith: 4A3BF8AC
 
+# --- ACTIVE (2026-12, signed with new key 266A668B2BF2698C) ---
+Codename: bookworm
+Suite: bookworm
+Components: main
+UDebComponents: main
+Architectures: arm64 armhf
+Description: repository for Raspberry Pi OS Bookworm (Debian 12)
+SignWith: 266A668B2BF2698C
+
+Codename: trixie
+Suite: trixie
+Components: main
+UDebComponents: main
+Architectures: arm64 armhf
+Description: repository for Raspberry Pi OS Trixie (Debian 13)
+SignWith: 266A668B2BF2698C

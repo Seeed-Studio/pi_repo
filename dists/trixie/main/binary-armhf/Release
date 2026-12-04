@@ -1,0 +1,7 @@
+Origin: seeed-studio.github.io
+Label: seeed-studio.github.io
+Archive: trixie
+Suite: trixie
+Codename: trixie
+Architecture: armhf
+Component: main

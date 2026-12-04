@@ -1,0 +1,35 @@
+Package: libbma456
+Priority: optional
+Section: base
+Maintainer: Peter Yang (turmary@126.com)
+Architecture: arm64
+Version: 1.0.0-1
+Filename: pool/main/libb/libbma456/libbma456_1.0.0-1_arm64.deb
+Size: 48900
+MD5sum: 140ab39df803d4e0cac810c0bed4cf0c
+SHA1: 15173aa2b1f5a97325a3f0adeed3d116a9b2971d
+SHA256: 1e9d2fcdcd9a0a8b46c2bd1d90449e6b060bea4b20503fd327d4b3b444fb201e
+SHA512: c7f76a736e56ac1e676cbb3da8cf794033bdbcfd2449c13f21fa7961a1a7e0d47dec4fab4585ae8aed5de9280a3777528dabe3f1f9c408a3c260022e19dd9e35
+Description: Raspberry Pi BMA456 Library
+ BMA456 Step Counter Control Library for the Raspberry Pi.  
+Homepage: https://github.com/Seeed-Studio/Seeed_BMA456/tree/rpi
+
+Package: libbmi088
+Priority: optional
+Section: base
+Installed-Size: 85
+Maintainer: Peter Yang <turmary@126.com>
+Architecture: arm64
+Version: 0.0.2-1
+Depends: libc6 (>= 2.17)
+Filename: pool/main/libb/libbmi088/libbmi088_0.0.2-1_arm64.deb
+Size: 15016
+MD5sum: 6a22549bef6dfe7ddee3712f5ee5191a
+SHA1: f1033ec52d720ed2f9fe42e6625426dd58b6371e
+SHA256: 8653238f7fb1a7fa86c7c0959b1a1028e634cfa09f6faf7609f2c3dbce3c0f2e
+SHA512: 8a76f1b2605c3f6ac05e6d2c129832599ace977a67a28a25fa355bd7abecbf61a88d0ffaa0128568f8636f3965b95fe4eee5705a8e00097344d7f65799c51411
+Description: Raspberry Pi BMI088 Library
+ BMI088 6-Axis Accelerometer & Gyroscope Control Library
+ for the Raspberry Pi.
+Homepage: https://github.com/turmary/bmi088-python
+
